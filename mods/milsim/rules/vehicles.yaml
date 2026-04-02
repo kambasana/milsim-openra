@@ -1,0 +1,641 @@
+# =============================================================================
+# VEHICLE BASE TEMPLATES
+# =============================================================================
+
+^Tank:
+	AlwaysVisible:
+	BodyOrientation:
+		QuantizedFacings: 32
+	HitShape:
+		Type: Circle
+			Radius: 512
+	Mobile:
+		Speed: 85
+		Locomotor: tracked
+		TurnSpeed: 16
+	Selectable:
+		Priority: 10
+	Targetable:
+		TargetTypes: Ground, Vehicle, Armor
+	Health:
+		HP: 50000
+	RevealsShroud:
+		Range: 7c0
+	AutoTarget:
+		InitialStance: ReturnFire
+	AutoTargetPriority@Default:
+		ValidTargets: Ground, Vehicle, Armor, Infantry
+	AttackTurreted:
+	Turreted:
+		TurnSpeed: 32
+		InitialFacing: 0
+	WithSpriteTurret:
+	RenderSprites:
+	MapEditorData:
+		Categories: Vehicles
+	Voiced:
+		VoiceSet: VehicleVoice
+
+^APC:
+	Inherits: ^Tank
+	Health:
+		HP: 25000
+	Mobile:
+		Speed: 75
+	Cargo:
+		MaxWeight: 8
+		Types: Infantry
+		UnloadVoice: Unload
+		AfterUnloadDelay: 25
+	Targetable:
+		TargetTypes: Ground, Vehicle
+
+^Artillery:
+	AlwaysVisible:
+	BodyOrientation:
+		QuantizedFacings: 32
+	HitShape:
+		Type: Circle
+			Radius: 512
+	Mobile:
+		Speed: 65
+		Locomotor: tracked
+		TurnSpeed: 12
+	Selectable:
+		Priority: 8
+	Targetable:
+		TargetTypes: Ground, Vehicle
+	Health:
+		HP: 20000
+	RevealsShroud:
+		Range: 5c0
+	AttackFrontal:
+		FacingTolerance: 128
+	RenderSprites:
+	MapEditorData:
+		Categories: Vehicles
+	Voiced:
+		VoiceSet: VehicleVoice
+
+# =============================================================================
+# US ARMOR
+# =============================================================================
+
+us_m1a2:
+	Inherits: ^Tank
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 10
+		Prerequisites: ~us
+		Description: actor-us-m1a2.description
+	Valued:
+		Cost: 2000
+	Tooltip:
+		Name: actor-us-m1a2.name
+		GenericName: actor-tank.name
+	Health:
+		HP: 60000
+	Mobile:
+		Speed: 85
+	Armament@PRIMARY:
+		Weapon: M256_120mm
+		LocalOffset: 1024,0,256
+	Armament@COAX:
+		Weapon: M240_Coax
+		LocalOffset: 768,0,200
+	Armament@AA:
+		Weapon: M2_50cal
+		LocalOffset: 256,0,384
+	RevealsShroud:
+		Range: 8c0
+	RenderSprites:
+		Image: us_m1a2
+
+us_m2bradley:
+	Inherits: ^APC
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 20
+		Prerequisites: ~us
+		Description: actor-us-m2bradley.description
+	Valued:
+		Cost: 1200
+	Tooltip:
+		Name: actor-us-m2bradley.name
+		GenericName: actor-ifv.name
+	Health:
+		HP: 30000
+	Mobile:
+		Speed: 80
+	Armament@PRIMARY:
+		Weapon: M242_Bushmaster
+		LocalOffset: 768,0,256
+	Armament@ATGM:
+		Weapon: TOW2B_ATGM
+		LocalOffset: 512,128,384
+	Armament@COAX:
+		Weapon: M240_Coax
+		LocalOffset: 512,0,200
+	Cargo:
+		MaxWeight: 6
+	RevealsShroud:
+		Range: 7c0
+	RenderSprites:
+		Image: us_m2bradley
+
+us_stryker:
+	Inherits: ^APC
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 30
+		Prerequisites: ~us
+		Description: actor-us-stryker.description
+	Valued:
+		Cost: 800
+	Tooltip:
+		Name: actor-us-stryker.name
+		GenericName: actor-apc.name
+	Health:
+		HP: 22000
+	Mobile:
+		Speed: 90
+		Locomotor: wheeled
+	Armament@PRIMARY:
+		Weapon: M2_50cal
+	Cargo:
+		MaxWeight: 9
+	RevealsShroud:
+		Range: 6c0
+	RenderSprites:
+		Image: us_stryker
+
+us_m109:
+	Inherits: ^Artillery
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 40
+		Prerequisites: ~us
+		Description: actor-us-m109.description
+	Valued:
+		Cost: 1500
+	Tooltip:
+		Name: actor-us-m109.name
+		GenericName: actor-sph.name
+	Health:
+		HP: 25000
+	Armament@PRIMARY:
+		Weapon: M284_155mm
+		LocalOffset: 1536,0,384
+	Turreted:
+		TurnSpeed: 16
+	AttackTurreted:
+	WithSpriteTurret:
+	RevealsShroud:
+		Range: 5c0
+	RenderSprites:
+		Image: us_m109
+
+us_himars:
+	Inherits: ^Artillery
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 50
+		Prerequisites: ~us
+		Description: actor-us-himars.description
+	Valued:
+		Cost: 2500
+	Tooltip:
+		Name: actor-us-himars.name
+		GenericName: actor-mlrs.name
+	Health:
+		HP: 18000
+	Mobile:
+		Speed: 80
+		Locomotor: wheeled
+	Armament@PRIMARY:
+		Weapon: GMLRS_Rocket
+		LocalOffset: 512,0,512
+	RevealsShroud:
+		Range: 5c0
+	RenderSprites:
+		Image: us_himars
+
+us_jltv:
+	Inherits: ^APC
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 60
+		Prerequisites: ~us
+		Description: actor-us-jltv.description
+	Valued:
+		Cost: 400
+	Tooltip:
+		Name: actor-us-jltv.name
+		GenericName: actor-utility.name
+	Health:
+		HP: 12000
+	Mobile:
+		Speed: 100
+		Locomotor: wheeled
+	Armament@PRIMARY:
+		Weapon: M2_50cal
+	Cargo:
+		MaxWeight: 4
+	RevealsShroud:
+		Range: 6c0
+	RenderSprites:
+		Image: us_jltv
+
+# =============================================================================
+# RUSSIAN ARMOR
+# =============================================================================
+
+ru_t90m:
+	Inherits: ^Tank
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 10
+		Prerequisites: ~ru
+		Description: actor-ru-t90m.description
+	Valued:
+		Cost: 1800
+	Tooltip:
+		Name: actor-ru-t90m.name
+		GenericName: actor-tank.name
+	Health:
+		HP: 55000
+	Mobile:
+		Speed: 80
+	Armament@PRIMARY:
+		Weapon: 2A46M5_125mm
+		LocalOffset: 1024,0,256
+	Armament@COAX:
+		Weapon: PKT_Coax
+		LocalOffset: 768,0,200
+	Armament@AA:
+		Weapon: Kord_HMG
+		LocalOffset: 256,0,384
+	RevealsShroud:
+		Range: 7c0
+	RenderSprites:
+		Image: ru_t90m
+
+ru_t72b3m:
+	Inherits: ^Tank
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 15
+		Prerequisites: ~ru
+		Description: actor-ru-t72b3m.description
+	Valued:
+		Cost: 1400
+	Tooltip:
+		Name: actor-ru-t72b3m.name
+		GenericName: actor-tank.name
+	Health:
+		HP: 45000
+	Mobile:
+		Speed: 75
+	Armament@PRIMARY:
+		Weapon: 2A46M5_125mm
+		LocalOffset: 1024,0,256
+	Armament@COAX:
+		Weapon: PKT_Coax
+	RevealsShroud:
+		Range: 6c0
+	RenderSprites:
+		Image: ru_t72b3m
+
+ru_bmp3:
+	Inherits: ^APC
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 20
+		Prerequisites: ~ru
+		Description: actor-ru-bmp3.description
+	Valued:
+		Cost: 1000
+	Tooltip:
+		Name: actor-ru-bmp3.name
+		GenericName: actor-ifv.name
+	Health:
+		HP: 25000
+	Mobile:
+		Speed: 75
+	Armament@PRIMARY:
+		Weapon: 2A72_30mm
+		LocalOffset: 768,0,256
+	Armament@SECONDARY:
+		Weapon: 2A70_100mm
+		LocalOffset: 768,0,200
+	Cargo:
+		MaxWeight: 7
+	RevealsShroud:
+		Range: 6c0
+	RenderSprites:
+		Image: ru_bmp3
+
+ru_btr82a:
+	Inherits: ^APC
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 25
+		Prerequisites: ~ru
+		Description: actor-ru-btr82a.description
+	Valued:
+		Cost: 600
+	Tooltip:
+		Name: actor-ru-btr82a.name
+		GenericName: actor-apc.name
+	Health:
+		HP: 18000
+	Mobile:
+		Speed: 85
+		Locomotor: wheeled
+	Armament@PRIMARY:
+		Weapon: 2A72_30mm
+	Cargo:
+		MaxWeight: 7
+	RevealsShroud:
+		Range: 5c0
+	RenderSprites:
+		Image: ru_btr82a
+
+ru_2s19:
+	Inherits: ^Artillery
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 40
+		Prerequisites: ~ru
+		Description: actor-ru-2s19.description
+	Valued:
+		Cost: 1400
+	Tooltip:
+		Name: actor-ru-2s19.name
+		GenericName: actor-sph.name
+	Health:
+		HP: 24000
+	Armament@PRIMARY:
+		Weapon: 2A64_152mm
+		LocalOffset: 1536,0,384
+	Turreted:
+		TurnSpeed: 12
+	AttackTurreted:
+	WithSpriteTurret:
+	RenderSprites:
+		Image: ru_2s19
+
+ru_bm21:
+	Inherits: ^Artillery
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 50
+		Prerequisites: ~ru
+		Description: actor-ru-bm21.description
+	Valued:
+		Cost: 900
+	Tooltip:
+		Name: actor-ru-bm21.name
+		GenericName: actor-mlrs.name
+	Health:
+		HP: 15000
+	Mobile:
+		Speed: 75
+		Locomotor: wheeled
+	Armament@PRIMARY:
+		Weapon: BM21_122mm
+		LocalOffset: 512,0,512
+	RenderSprites:
+		Image: ru_bm21
+
+# =============================================================================
+# CHINESE PLA ARMOR
+# =============================================================================
+
+cn_ztz99a:
+	Inherits: ^Tank
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 10
+		Prerequisites: ~cn
+		Description: actor-cn-ztz99a.description
+	Valued:
+		Cost: 1900
+	Tooltip:
+		Name: actor-cn-ztz99a.name
+		GenericName: actor-tank.name
+	Health:
+		HP: 55000
+	Mobile:
+		Speed: 80
+	Armament@PRIMARY:
+		Weapon: ZPT98_125mm
+		LocalOffset: 1024,0,256
+	Armament@COAX:
+		Weapon: Type86_Coax
+	Armament@AA:
+		Weapon: QJC88_HMG
+		LocalOffset: 256,0,384
+	RevealsShroud:
+		Range: 7c0
+	RenderSprites:
+		Image: cn_ztz99a
+
+cn_zbd04a:
+	Inherits: ^APC
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 20
+		Prerequisites: ~cn
+		Description: actor-cn-zbd04a.description
+	Valued:
+		Cost: 1000
+	Tooltip:
+		Name: actor-cn-zbd04a.name
+		GenericName: actor-ifv.name
+	Health:
+		HP: 24000
+	Mobile:
+		Speed: 75
+	Armament@PRIMARY:
+		Weapon: ZPT99_30mm
+	Armament@ATGM:
+		Weapon: HJ73C_ATGM
+	Cargo:
+		MaxWeight: 7
+	RevealsShroud:
+		Range: 6c0
+	RenderSprites:
+		Image: cn_zbd04a
+
+# =============================================================================
+# UK ARMOR
+# =============================================================================
+
+uk_challenger2:
+	Inherits: ^Tank
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 10
+		Prerequisites: ~uk
+		Description: actor-uk-challenger2.description
+	Valued:
+		Cost: 1900
+	Tooltip:
+		Name: actor-uk-challenger2.name
+		GenericName: actor-tank.name
+	Health:
+		HP: 58000
+	Mobile:
+		Speed: 78
+	Armament@PRIMARY:
+		Weapon: L30A1_120mm
+		LocalOffset: 1024,0,256
+	Armament@COAX:
+		Weapon: L94A1_Coax
+	RevealsShroud:
+		Range: 7c0
+	RenderSprites:
+		Image: uk_challenger2
+
+uk_warrior:
+	Inherits: ^APC
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 20
+		Prerequisites: ~uk
+		Description: actor-uk-warrior.description
+	Valued:
+		Cost: 900
+	Tooltip:
+		Name: actor-uk-warrior.name
+		GenericName: actor-ifv.name
+	Health:
+		HP: 22000
+	Mobile:
+		Speed: 75
+	Armament@PRIMARY:
+		Weapon: L21A1_30mm
+	Cargo:
+		MaxWeight: 7
+	RevealsShroud:
+		Range: 6c0
+	RenderSprites:
+		Image: uk_warrior
+
+# =============================================================================
+# ISRAELI ARMOR
+# =============================================================================
+
+il_merkava4:
+	Inherits: ^Tank
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 10
+		Prerequisites: ~il
+		Description: actor-il-merkava4.description
+	Valued:
+		Cost: 2100
+	Tooltip:
+		Name: actor-il-merkava4.name
+		GenericName: actor-tank.name
+	Health:
+		HP: 58000
+	Mobile:
+		Speed: 75
+	Armament@PRIMARY:
+		Weapon: MG253_120mm
+		LocalOffset: 1024,0,256
+	Armament@COAX:
+		Weapon: FN_MAG_Coax
+	Armament@AA:
+		Weapon: M2_50cal
+		LocalOffset: 256,0,384
+	Cargo:
+		MaxWeight: 6
+		Types: Infantry
+	RevealsShroud:
+		Range: 8c0
+	RenderSprites:
+		Image: il_merkava4
+
+il_namer:
+	Inherits: ^APC
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 20
+		Prerequisites: ~il
+		Description: actor-il-namer.description
+	Valued:
+		Cost: 1600
+	Tooltip:
+		Name: actor-il-namer.name
+		GenericName: actor-apc.name
+	Health:
+		HP: 40000
+	Mobile:
+		Speed: 70
+	Armament@PRIMARY:
+		Weapon: M2_50cal
+	Cargo:
+		MaxWeight: 9
+	RevealsShroud:
+		Range: 6c0
+	RenderSprites:
+		Image: il_namer
+
+# =============================================================================
+# TECHNICAL / INSURGENT VEHICLES
+# =============================================================================
+
+ins_technical:
+	Inherits: ^APC
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 10
+		Prerequisites: ~ins
+		Description: actor-ins-technical.description
+	Valued:
+		Cost: 200
+	Tooltip:
+		Name: actor-ins-technical.name
+		GenericName: actor-utility.name
+	Health:
+		HP: 8000
+	Mobile:
+		Speed: 110
+		Locomotor: wheeled
+	Armament@PRIMARY:
+		Weapon: DShK_HMG
+	Cargo:
+		MaxWeight: 6
+	RevealsShroud:
+		Range: 5c0
+	RenderSprites:
+		Image: ins_technical
+
+ins_vbied:
+	Inherits: ^APC
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 20
+		Prerequisites: ~ins
+		Description: actor-ins-vbied.description
+	Valued:
+		Cost: 300
+	Tooltip:
+		Name: actor-ins-vbied.name
+		GenericName: actor-utility.name
+	Health:
+		HP: 5000
+	Mobile:
+		Speed: 100
+		Locomotor: wheeled
+	Explodes:
+		Weapon: VBIED_Explosion
+		EmptyWeapon: VBIED_Explosion
+	-Cargo:
+	RevealsShroud:
+		Range: 4c0
+	RenderSprites:
+		Image: ins_vbied

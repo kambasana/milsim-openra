@@ -1,0 +1,87 @@
+General:
+	Name: Temperate
+	Id: TEMPERATE
+	EditorTemplateOrder: Terrain, Roads, Water, Urban
+	Palette:
+
+Terrain:
+	TerrainType@Clear:
+		Type: Clear
+		Color: 7B8B4E
+		TargetTypes: Ground
+	TerrainType@Road:
+		Type: Road
+		Color: 8C8C7A
+		TargetTypes: Ground
+	TerrainType@Forest:
+		Type: Forest
+		Color: 3D5C2E
+		TargetTypes: Ground, Trees
+	TerrainType@Urban:
+		Type: Urban
+		Color: 7A7A6E
+		TargetTypes: Ground, Building
+	TerrainType@Water:
+		Type: Water
+		Color: 3A5C8C
+		TargetTypes: Water
+	TerrainType@Mountain:
+		Type: Mountain
+		Color: 6E6E5C
+		TargetTypes: Ground, Impassable
+	TerrainType@Swamp:
+		Type: Swamp
+		Color: 4E5C3A
+		TargetTypes: Ground
+	TerrainType@Desert:
+		Type: Desert
+		Color: C8B87A
+		TargetTypes: Ground
+	TerrainType@Bridge:
+		Type: Bridge
+		Color: 8C7A5C
+		TargetTypes: Ground
+
+Templates:
+	Template@0:
+		Id: 0
+		Images: tilesets/temperate/clear.png
+		Size: 1,1
+		Categories: Terrain
+		Tiles:
+			0: Clear
+	Template@1:
+		Id: 1
+		Images: tilesets/temperate/road.png
+		Size: 1,1
+		Categories: Roads
+		Tiles:
+			0: Road
+	Template@2:
+		Id: 2
+		Images: tilesets/temperate/forest.png
+		Size: 1,1
+		Categories: Terrain
+		Tiles:
+			0: Forest
+	Template@3:
+		Id: 3
+		Images: tilesets/temperate/urban.png
+		Size: 1,1
+		Categories: Urban
+		Tiles:
+			0: Urban
+	Template@4:
+		Id: 4
+		Images: tilesets/temperate/water.png
+		Size: 1,1
+		Categories: Water
+		Tiles:
+			0: Water
+	Template@5:
+		Id: 5
+		Images: tilesets/temperate/mountain.png
+		Size: 1,1
+		Categories: Terrain
+		Tiles:
+			0: Mountain

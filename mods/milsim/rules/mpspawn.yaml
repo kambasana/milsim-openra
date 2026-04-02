@@ -1,0 +1,10 @@
+mpspawn:
+	AlwaysVisible:
+	Immobile:
+		OccupiesSpace: false
+	MapEditorData:
+		Categories: System
+	RenderSprites:
+		Image: mpspawn
+	WithSpriteBody:
+	Interactable:

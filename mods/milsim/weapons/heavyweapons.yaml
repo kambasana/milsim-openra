@@ -1,0 +1,292 @@
+# =============================================================================
+# TANK MAIN GUNS
+# =============================================================================
+
+M256_120mm:
+	ReloadDelay: 40
+	Range: 10c0
+	Report: TankCannon
+	Projectile: Bullet
+		Speed: 512
+		Blockable: false
+	Warhead@AP: SpreadDamage
+		Spread: 128
+		Damage: 20000
+		Versus:
+			None: 100
+			Light: 100
+			Medium: 100
+			Heavy: 75
+		DamageTypes: TankGun
+
+2A46M5_125mm:
+	ReloadDelay: 35
+	Range: 9c512
+	Report: TankCannon
+	Projectile: Bullet
+		Speed: 480
+		Blockable: false
+	Warhead@AP: SpreadDamage
+		Spread: 128
+		Damage: 19000
+		Versus:
+			None: 100
+			Light: 100
+			Medium: 100
+			Heavy: 70
+		DamageTypes: TankGun
+
+ZPT98_125mm:
+	ReloadDelay: 36
+	Range: 9c512
+	Report: TankCannon
+	Projectile: Bullet
+		Speed: 490
+		Blockable: false
+	Warhead@AP: SpreadDamage
+		Spread: 128
+		Damage: 19000
+		Versus:
+			None: 100
+			Light: 100
+			Medium: 100
+			Heavy: 72
+		DamageTypes: TankGun
+
+L30A1_120mm:
+	ReloadDelay: 42
+	Range: 10c0
+	Report: TankCannon
+	Projectile: Bullet
+		Speed: 500
+		Blockable: false
+	Warhead@AP: SpreadDamage
+		Spread: 128
+		Damage: 20000
+		Versus:
+			None: 100
+			Light: 100
+			Medium: 100
+			Heavy: 75
+		DamageTypes: TankGun
+
+MG253_120mm:
+	ReloadDelay: 40
+	Range: 10c0
+	Report: TankCannon
+	Projectile: Bullet
+		Speed: 510
+		Blockable: false
+	Warhead@AP: SpreadDamage
+		Spread: 128
+		Damage: 20000
+		Versus:
+			None: 100
+			Light: 100
+			Medium: 100
+			Heavy: 75
+		DamageTypes: TankGun
+
+# =============================================================================
+# AUTOCANNONS
+# =============================================================================
+
+M242_Bushmaster:
+	ReloadDelay: 6
+	Range: 7c0
+	Burst: 3
+	BurstDelay: 2
+	Report: Autocannon
+	Projectile: Bullet
+		Speed: 540
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 192
+		Damage: 3500
+		Versus:
+			None: 100
+			Light: 80
+			Medium: 40
+			Heavy: 10
+		DamageTypes: Autocannon
+
+2A72_30mm:
+	ReloadDelay: 6
+	Range: 6c512
+	Burst: 3
+	BurstDelay: 2
+	Report: Autocannon
+	Projectile: Bullet
+		Speed: 520
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 192
+		Damage: 3200
+		Versus:
+			None: 100
+			Light: 75
+			Medium: 35
+			Heavy: 8
+		DamageTypes: Autocannon
+
+L21A1_30mm:
+	ReloadDelay: 6
+	Range: 6c512
+	Burst: 3
+	BurstDelay: 2
+	Report: Autocannon
+	Projectile: Bullet
+		Speed: 530
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 192
+		Damage: 3300
+		Versus:
+			None: 100
+			Light: 78
+			Medium: 38
+			Heavy: 9
+		DamageTypes: Autocannon
+
+ZPT99_30mm:
+	ReloadDelay: 6
+	Range: 6c512
+	Burst: 3
+	BurstDelay: 2
+	Report: Autocannon
+	Projectile: Bullet
+		Speed: 520
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 192
+		Damage: 3200
+		Versus:
+			None: 100
+			Light: 75
+			Medium: 35
+			Heavy: 8
+		DamageTypes: Autocannon
+
+2A70_100mm:
+	ReloadDelay: 25
+	Range: 7c0
+	Report: TankCannon
+	Projectile: Bullet
+		Speed: 420
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 256
+		Damage: 8000
+		Versus:
+			None: 100
+			Light: 100
+			Medium: 70
+			Heavy: 30
+		DamageTypes: TankGun
+
+# =============================================================================
+# ARTILLERY
+# =============================================================================
+
+M284_155mm:
+	ReloadDelay: 60
+	Range: 20c0
+	MinRange: 4c0
+	Report: ArtilleryCannon
+	Projectile: Bullet
+		Speed: 384
+		Blockable: false
+		LaunchAngle: 384
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 1c0
+		Damage: 12000
+		Versus:
+			None: 100
+			Light: 60
+			Medium: 30
+			Heavy: 10
+		DamageTypes: Artillery
+	Warhead@SECONDARY: CreateEffect
+		Explosions: artillery_explosion
+		ImpactSounds: ArtilleryImpact
+
+2A64_152mm:
+	ReloadDelay: 55
+	Range: 21c0
+	MinRange: 4c0
+	Report: ArtilleryCannon
+	Projectile: Bullet
+		Speed: 370
+		Blockable: false
+		LaunchAngle: 384
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 1c0
+		Damage: 13000
+		Versus:
+			None: 100
+			Light: 65
+			Medium: 32
+			Heavy: 12
+		DamageTypes: Artillery
+
+GMLRS_Rocket:
+	ReloadDelay: 120
+	Range: 30c0
+	MinRange: 8c0
+	Report: RocketSalvo
+	Burst: 6
+	BurstDelay: 3
+	Projectile: Missile
+		Speed: 512
+		RangeLimit: 35c0
+		HorizontalRateOfTurn: 5
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 1c512
+		Damage: 10000
+		Versus:
+			None: 100
+			Light: 70
+			Medium: 40
+			Heavy: 15
+		DamageTypes: Artillery
+
+BM21_122mm:
+	ReloadDelay: 150
+	Range: 18c0
+	MinRange: 5c0
+	Report: RocketSalvo
+	Burst: 10
+	BurstDelay: 2
+	Projectile: Missile
+		Speed: 420
+		RangeLimit: 22c0
+		HorizontalRateOfTurn: 3
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 2c0
+		Damage: 7000
+		Versus:
+			None: 100
+			Light: 50
+			Medium: 25
+			Heavy: 8
+		DamageTypes: Artillery
+
+# =============================================================================
+# EXPLOSIVES / IED
+# =============================================================================
+
+VBIED_Explosion:
+	ReloadDelay: 1
+	Range: 0c256
+	Report: Explosion
+	Projectile: Bullet
+		Speed: 999
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 3c0
+		Damage: 25000
+		Versus:
+			None: 100
+			Light: 80
+			Medium: 50
+			Heavy: 30
+		DamageTypes: Explosive

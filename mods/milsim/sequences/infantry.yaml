@@ -1,0 +1,75 @@
+# Infantry sprite sequences
+# Each unit needs idle + walk animations in 8 directions
+# Using placeholder PNG sprites until art pipeline is ready
+
+us_riflesquad:
+	idle:
+		Filename: sequences/assets/us_riflesquad.png
+
+us_weaponssquad:
+	idle:
+		Filename: sequences/assets/us_weaponssquad.png
+
+us_javelinteam:
+	idle:
+		Filename: sequences/assets/us_javelinteam.png
+
+us_sniper:
+	idle:
+		Filename: sequences/assets/us_sniper.png
+
+ru_motorriflesquad:
+	idle:
+		Filename: sequences/assets/ru_motorriflesquad.png
+
+ru_pkmteam:
+	idle:
+		Filename: sequences/assets/ru_pkmteam.png
+
+ru_kornetteam:
+	idle:
+		Filename: sequences/assets/ru_kornetteam.png
+
+ru_spetsnaz:
+	idle:
+		Filename: sequences/assets/ru_spetsnaz.png
+
+cn_riflesquad:
+	idle:
+		Filename: sequences/assets/cn_riflesquad.png
+
+cn_hj12team:
+	idle:
+		Filename: sequences/assets/cn_hj12team.png
+
+uk_riflesection:
+	idle:
+		Filename: sequences/assets/uk_riflesection.png
+
+uk_nlaw_team:
+	idle:
+		Filename: sequences/assets/uk_nlaw_team.png
+
+il_riflesquad:
+	idle:
+		Filename: sequences/assets/il_riflesquad.png
+
+il_spiketeam:
+	idle:
+		Filename: sequences/assets/il_spiketeam.png
+
+ir_irgc_squad:
+	idle:
+		Filename: sequences/assets/ir_irgc_squad.png
+
+ins_cell:
+	idle:
+		Filename: sequences/assets/ins_cell.png
+
+ins_rpg:
+	idle:
+		Filename: sequences/assets/ins_rpg.png
+
+mpspawn:
+	idle:
+		Filename: sequences/assets/mpspawn.png

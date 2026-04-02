@@ -1,0 +1,157 @@
+# =============================================================================
+# ANTI-TANK GUIDED MISSILES
+# =============================================================================
+
+FGM148_Javelin:
+	ReloadDelay: 80
+	Range: 8c0
+	MinRange: 1c512
+	Report: MissileLaunch
+	Projectile: Missile
+		Speed: 384
+		HorizontalRateOfTurn: 20
+		RangeLimit: 10c0
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 15000
+		Versus:
+			None: 100
+			Light: 100
+			Medium: 100
+			Heavy: 85
+		DamageTypes: AntiTank, TopAttack
+
+TOW2B_ATGM:
+	ReloadDelay: 100
+	Range: 8c512
+	MinRange: 2c0
+	Report: MissileLaunch
+	Projectile: Missile
+		Speed: 320
+		HorizontalRateOfTurn: 15
+		RangeLimit: 10c0
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 14000
+		Versus:
+			None: 100
+			Light: 100
+			Medium: 100
+			Heavy: 80
+		DamageTypes: AntiTank, TopAttack
+
+NLAW_ATGM:
+	ReloadDelay: 120
+	Range: 6c0
+	MinRange: 0c512
+	Report: MissileLaunch
+	Projectile: Missile
+		Speed: 400
+		HorizontalRateOfTurn: 25
+		RangeLimit: 7c0
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 13000
+		Versus:
+			None: 100
+			Light: 100
+			Medium: 100
+			Heavy: 75
+		DamageTypes: AntiTank, TopAttack
+
+Spike_ATGM:
+	ReloadDelay: 90
+	Range: 9c0
+	MinRange: 1c0
+	Report: MissileLaunch
+	Projectile: Missile
+		Speed: 360
+		HorizontalRateOfTurn: 20
+		RangeLimit: 11c0
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 15000
+		Versus:
+			None: 100
+			Light: 100
+			Medium: 100
+			Heavy: 85
+		DamageTypes: AntiTank
+
+Kornet_ATGM:
+	ReloadDelay: 90
+	Range: 10c0
+	MinRange: 1c0
+	Report: MissileLaunch
+	Projectile: Missile
+		Speed: 340
+		HorizontalRateOfTurn: 12
+		RangeLimit: 12c0
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 16000
+		Versus:
+			None: 100
+			Light: 100
+			Medium: 100
+			Heavy: 90
+		DamageTypes: AntiTank
+
+HJ12_ATGM:
+	ReloadDelay: 85
+	Range: 8c0
+	MinRange: 1c512
+	Report: MissileLaunch
+	Projectile: Missile
+		Speed: 370
+		HorizontalRateOfTurn: 20
+		RangeLimit: 10c0
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 14500
+		Versus:
+			None: 100
+			Light: 100
+			Medium: 100
+			Heavy: 82
+		DamageTypes: AntiTank, TopAttack
+
+HJ73C_ATGM:
+	ReloadDelay: 100
+	Range: 6c0
+	MinRange: 1c0
+	Report: MissileLaunch
+	Projectile: Missile
+		Speed: 280
+		HorizontalRateOfTurn: 10
+		RangeLimit: 7c0
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 10000
+		Versus:
+			None: 100
+			Light: 100
+			Medium: 80
+			Heavy: 50
+		DamageTypes: AntiTank
+
+# =============================================================================
+# ROCKET PROPELLED GRENADES
+# =============================================================================
+
+RPG7V2:
+	ReloadDelay: 35
+	Range: 3c0
+	Report: RPGLaunch
+	Projectile: Bullet
+		Speed: 256
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 256
+		Damage: 8000
+		Versus:
+			None: 100
+			Light: 90
+			Medium: 60
+			Heavy: 25
+		DamageTypes: AntiTank

@@ -1,0 +1,108 @@
+# Vehicle sprite sequences
+# Each vehicle needs hull + turret sprites in multiple facings
+
+us_m1a2:
+	idle:
+		Filename: sequences/assets/us_m1a2.png
+	turret:
+		Filename: sequences/assets/us_m1a2_turret.png
+
+us_m2bradley:
+	idle:
+		Filename: sequences/assets/us_m2bradley.png
+	turret:
+		Filename: sequences/assets/us_m2bradley_turret.png
+
+us_stryker:
+	idle:
+		Filename: sequences/assets/us_stryker.png
+
+us_m109:
+	idle:
+		Filename: sequences/assets/us_m109.png
+	turret:
+		Filename: sequences/assets/us_m109_turret.png
+
+us_himars:
+	idle:
+		Filename: sequences/assets/us_himars.png
+
+us_jltv:
+	idle:
+		Filename: sequences/assets/us_jltv.png
+
+ru_t90m:
+	idle:
+		Filename: sequences/assets/ru_t90m.png
+	turret:
+		Filename: sequences/assets/ru_t90m_turret.png
+
+ru_t72b3m:
+	idle:
+		Filename: sequences/assets/ru_t72b3m.png
+	turret:
+		Filename: sequences/assets/ru_t72b3m_turret.png
+
+ru_bmp3:
+	idle:
+		Filename: sequences/assets/ru_bmp3.png
+	turret:
+		Filename: sequences/assets/ru_bmp3_turret.png
+
+ru_btr82a:
+	idle:
+		Filename: sequences/assets/ru_btr82a.png
+	turret:
+		Filename: sequences/assets/ru_btr82a_turret.png
+
+ru_2s19:
+	idle:
+		Filename: sequences/assets/ru_2s19.png
+	turret:
+		Filename: sequences/assets/ru_2s19_turret.png
+
+ru_bm21:
+	idle:
+		Filename: sequences/assets/ru_bm21.png
+
+cn_ztz99a:
+	idle:
+		Filename: sequences/assets/cn_ztz99a.png
+	turret:
+		Filename: sequences/assets/cn_ztz99a_turret.png
+
+cn_zbd04a:
+	idle:
+		Filename: sequences/assets/cn_zbd04a.png
+	turret:
+		Filename: sequences/assets/cn_zbd04a_turret.png
+
+uk_challenger2:
+	idle:
+		Filename: sequences/assets/uk_challenger2.png
+	turret:
+		Filename: sequences/assets/uk_challenger2_turret.png
+
+uk_warrior:
+	idle:
+		Filename: sequences/assets/uk_warrior.png
+	turret:
+		Filename: sequences/assets/uk_warrior_turret.png
+
+il_merkava4:
+	idle:
+		Filename: sequences/assets/il_merkava4.png
+	turret:
+		Filename: sequences/assets/il_merkava4_turret.png
+
+il_namer:
+	idle:
+		Filename: sequences/assets/il_namer.png
+
+ins_technical:
+	idle:
+		Filename: sequences/assets/ins_technical.png
+
+ins_vbied:
+	idle:
+		Filename: sequences/assets/ins_vbied.png

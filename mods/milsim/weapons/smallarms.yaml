@@ -1,0 +1,419 @@
+# =============================================================================
+# SMALL ARMS — 5.56mm / 5.45mm RIFLES
+# =============================================================================
+
+M4A1_Carbine:
+	ReloadDelay: 8
+	Range: 5c0
+	Report: RifleShot
+	Projectile: Bullet
+		Speed: 682
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 1200
+		Versus:
+			None: 100
+			Light: 30
+			Medium: 5
+			Heavy: 0
+		DamageTypes: SmallArms
+
+AK74M_Rifle:
+	ReloadDelay: 8
+	Range: 5c0
+	Report: RifleShot
+	Projectile: Bullet
+		Speed: 650
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 1100
+		Versus:
+			None: 100
+			Light: 25
+			Medium: 5
+			Heavy: 0
+		DamageTypes: SmallArms
+
+AK12_Rifle:
+	ReloadDelay: 7
+	Range: 5c512
+	Report: RifleShot
+	Projectile: Bullet
+		Speed: 680
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 1300
+		Versus:
+			None: 100
+			Light: 30
+			Medium: 5
+			Heavy: 0
+		DamageTypes: SmallArms
+
+QBZ191_Rifle:
+	ReloadDelay: 8
+	Range: 5c0
+	Report: RifleShot
+	Projectile: Bullet
+		Speed: 700
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 1150
+		Versus:
+			None: 100
+			Light: 28
+			Medium: 5
+			Heavy: 0
+		DamageTypes: SmallArms
+
+L85A3_Rifle:
+	ReloadDelay: 8
+	Range: 5c256
+	Report: RifleShot
+	Projectile: Bullet
+		Speed: 670
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 1200
+		Versus:
+			None: 100
+			Light: 30
+			Medium: 5
+			Heavy: 0
+		DamageTypes: SmallArms
+
+Tavor_Rifle:
+	ReloadDelay: 8
+	Range: 5c0
+	Report: RifleShot
+	Projectile: Bullet
+		Speed: 660
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 1200
+		Versus:
+			None: 100
+			Light: 30
+			Medium: 5
+			Heavy: 0
+		DamageTypes: SmallArms
+
+AK47_Rifle:
+	ReloadDelay: 9
+	Range: 4c512
+	Report: RifleShot
+	Projectile: Bullet
+		Speed: 580
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 1300
+		Versus:
+			None: 100
+			Light: 25
+			Medium: 5
+			Heavy: 0
+		DamageTypes: SmallArms
+
+# =============================================================================
+# LIGHT MACHINE GUNS
+# =============================================================================
+
+M249_SAW:
+	ReloadDelay: 5
+	Range: 6c0
+	Burst: 3
+	BurstDelay: 2
+	Report: MachineGun
+	Projectile: Bullet
+		Speed: 690
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 256
+		Damage: 800
+		Versus:
+			None: 100
+			Light: 30
+			Medium: 5
+			Heavy: 0
+		DamageTypes: SmallArms
+
+L7A2_LMG:
+	ReloadDelay: 5
+	Range: 6c512
+	Burst: 3
+	BurstDelay: 2
+	Report: MachineGun
+	Projectile: Bullet
+		Speed: 640
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 256
+		Damage: 900
+		Versus:
+			None: 100
+			Light: 35
+			Medium: 10
+			Heavy: 0
+		DamageTypes: SmallArms
+
+# =============================================================================
+# MEDIUM MACHINE GUNS (7.62mm)
+# =============================================================================
+
+M240B_MMG:
+	ReloadDelay: 5
+	Range: 7c0
+	Burst: 4
+	BurstDelay: 2
+	Report: MachineGun
+	Projectile: Bullet
+		Speed: 640
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 256
+		Damage: 1000
+		Versus:
+			None: 100
+			Light: 40
+			Medium: 10
+			Heavy: 0
+		DamageTypes: SmallArms
+
+PKM_MMG:
+	ReloadDelay: 5
+	Range: 7c0
+	Burst: 4
+	BurstDelay: 2
+	Report: MachineGun
+	Projectile: Bullet
+		Speed: 620
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 256
+		Damage: 950
+		Versus:
+			None: 100
+			Light: 38
+			Medium: 10
+			Heavy: 0
+		DamageTypes: SmallArms
+
+M240_Coax:
+	ReloadDelay: 4
+	Range: 6c0
+	Burst: 5
+	BurstDelay: 1
+	Report: MachineGun
+	Projectile: Bullet
+		Speed: 640
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 900
+		Versus:
+			None: 100
+			Light: 35
+			Medium: 8
+			Heavy: 0
+		DamageTypes: SmallArms
+
+PKT_Coax:
+	ReloadDelay: 4
+	Range: 6c0
+	Burst: 5
+	BurstDelay: 1
+	Report: MachineGun
+	Projectile: Bullet
+		Speed: 620
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 850
+		Versus:
+			None: 100
+			Light: 35
+			Medium: 8
+			Heavy: 0
+		DamageTypes: SmallArms
+
+L94A1_Coax:
+	ReloadDelay: 4
+	Range: 6c0
+	Burst: 5
+	BurstDelay: 1
+	Report: MachineGun
+	Projectile: Bullet
+		Speed: 640
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 900
+		Versus:
+			None: 100
+			Light: 35
+			Medium: 8
+			Heavy: 0
+		DamageTypes: SmallArms
+
+FN_MAG_Coax:
+	ReloadDelay: 4
+	Range: 6c0
+	Burst: 5
+	BurstDelay: 1
+	Report: MachineGun
+	Projectile: Bullet
+		Speed: 640
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 900
+		Versus:
+			None: 100
+			Light: 35
+			Medium: 8
+			Heavy: 0
+		DamageTypes: SmallArms
+
+Type86_Coax:
+	ReloadDelay: 4
+	Range: 6c0
+	Burst: 5
+	BurstDelay: 1
+	Report: MachineGun
+	Projectile: Bullet
+		Speed: 620
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 128
+		Damage: 850
+		Versus:
+			None: 100
+			Light: 33
+			Medium: 8
+			Heavy: 0
+		DamageTypes: SmallArms
+
+# =============================================================================
+# HEAVY MACHINE GUNS (12.7mm / 14.5mm)
+# =============================================================================
+
+M2_50cal:
+	ReloadDelay: 6
+	Range: 8c0
+	Burst: 3
+	BurstDelay: 2
+	Report: HeavyMachineGun
+	Projectile: Bullet
+		Speed: 560
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 256
+		Damage: 2000
+		Versus:
+			None: 100
+			Light: 60
+			Medium: 25
+			Heavy: 5
+		DamageTypes: SmallArms
+
+Kord_HMG:
+	ReloadDelay: 6
+	Range: 7c512
+	Burst: 3
+	BurstDelay: 2
+	Report: HeavyMachineGun
+	Projectile: Bullet
+		Speed: 540
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 256
+		Damage: 1900
+		Versus:
+			None: 100
+			Light: 58
+			Medium: 22
+			Heavy: 5
+		DamageTypes: SmallArms
+
+QJC88_HMG:
+	ReloadDelay: 6
+	Range: 7c512
+	Burst: 3
+	BurstDelay: 2
+	Report: HeavyMachineGun
+	Projectile: Bullet
+		Speed: 540
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 256
+		Damage: 1900
+		Versus:
+			None: 100
+			Light: 58
+			Medium: 22
+			Heavy: 5
+		DamageTypes: SmallArms
+
+DShK_HMG:
+	ReloadDelay: 6
+	Range: 7c0
+	Burst: 3
+	BurstDelay: 2
+	Report: HeavyMachineGun
+	Projectile: Bullet
+		Speed: 530
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 256
+		Damage: 1800
+		Versus:
+			None: 100
+			Light: 55
+			Medium: 20
+			Heavy: 5
+		DamageTypes: SmallArms
+
+# =============================================================================
+# SNIPER / DMR
+# =============================================================================
+
+M110_SASS:
+	ReloadDelay: 25
+	Range: 10c0
+	Report: SniperShot
+	Projectile: Bullet
+		Speed: 720
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 64
+		Damage: 4000
+		Versus:
+			None: 100
+			Light: 40
+			Medium: 10
+			Heavy: 0
+		DamageTypes: SmallArms
+
+VSS_Vintorez:
+	ReloadDelay: 15
+	Range: 5c0
+	Report: SuppressedShot
+	Projectile: Bullet
+		Speed: 480
+		Blockable: false
+	Warhead@PRIMARY: SpreadDamage
+		Spread: 64
+		Damage: 3000
+		Versus:
+			None: 100
+			Light: 45
+			Medium: 10
+			Heavy: 0
+		DamageTypes: SmallArms

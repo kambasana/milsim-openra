@@ -1,0 +1,170 @@
+^baseworld:
+	Inherits: ^palettes
+	ActorMap:
+	AlwaysVisible:
+	ControlGroups:
+
+	# =========================================================================
+	# FACTIONS — Real-world military forces
+	# =========================================================================
+
+	Faction@Random:
+		InternalName: Random
+		Name: faction-random.name
+		RandomFactionMembers: us, uk, fr, de, pl, ru, cn, ir, kp, il, kr, tw, in, tr, au, ins
+		Description: faction-random.description
+
+	# --- NATO / Western ---
+
+	Faction@US:
+		InternalName: us
+		Name: faction-us.name
+		Side: BLUFOR
+		Description: faction-us.description
+
+	Faction@UK:
+		InternalName: uk
+		Name: faction-uk.name
+		Side: BLUFOR
+		Description: faction-uk.description
+
+	Faction@FR:
+		InternalName: fr
+		Name: faction-fr.name
+		Side: BLUFOR
+		Description: faction-fr.description
+
+	Faction@DE:
+		InternalName: de
+		Name: faction-de.name
+		Side: BLUFOR
+		Description: faction-de.description
+
+	Faction@PL:
+		InternalName: pl
+		Name: faction-pl.name
+		Side: BLUFOR
+		Description: faction-pl.description
+
+	# --- Adversary ---
+
+	Faction@RU:
+		InternalName: ru
+		Name: faction-ru.name
+		Side: OPFOR
+		Description: faction-ru.description
+
+	Faction@CN:
+		InternalName: cn
+		Name: faction-cn.name
+		Side: OPFOR
+		Description: faction-cn.description
+
+	Faction@IR:
+		InternalName: ir
+		Name: faction-ir.name
+		Side: OPFOR
+		Description: faction-ir.description
+
+	Faction@KP:
+		InternalName: kp
+		Name: faction-kp.name
+		Side: OPFOR
+		Description: faction-kp.description
+
+	# --- Regional ---
+
+	Faction@IL:
+		InternalName: il
+		Name: faction-il.name
+		Side: BLUFOR
+		Description: faction-il.description
+
+	Faction@KR:
+		InternalName: kr
+		Name: faction-kr.name
+		Side: BLUFOR
+		Description: faction-kr.description
+
+	Faction@TW:
+		InternalName: tw
+		Name: faction-tw.name
+		Side: BLUFOR
+		Description: faction-tw.description
+
+	Faction@IN:
+		InternalName: in
+		Name: faction-in.name
+		Side: NEUTRAL
+		Description: faction-in.description
+
+	Faction@TR:
+		InternalName: tr
+		Name: faction-tr.name
+		Side: BLUFOR
+		Description: faction-tr.description
+
+	Faction@AU:
+		InternalName: au
+		Name: faction-au.name
+		Side: BLUFOR
+		Description: faction-au.description
+
+	# --- Non-State ---
+
+	Faction@INS:
+		InternalName: ins
+		Name: faction-ins.name
+		Side: OPFOR
+		Description: faction-ins.description
+
+	LoadWidgetAtGameStart:
+	MusicPlaylist:
+	ScreenMap:
+	Selection:
+	TerrainRenderer:
+
+world:
+	Inherits: ^baseworld
+	ColorPickerManager:
+		PreviewActor: us_riflesquad
+	CreateMapPlayers:
+	CustomTerrainDebugOverlay:
+	DebugVisualizations:
+	MapStartingLocations:
+	SpawnMapActors:
+	SpawnStartingUnits:
+
+	# US starting units
+	StartingUnits@US:
+		BaseActor: us_riflesquad
+		Factions: us
+		ClassName: options-starting-units.unlabeled
+
+	# Russian starting units
+	StartingUnits@RU:
+		BaseActor: ru_motorriflesquad
+		Factions: ru
+		ClassName: options-starting-units.unlabeled
+
+	# Default for other factions
+	StartingUnits@Default:
+		BaseActor: us_riflesquad
+		Factions: uk, fr, de, pl, il, kr, tw, in, tr, au
+		ClassName: options-starting-units.unlabeled
+
+	StartingUnits@OPFOR:
+		BaseActor: ru_motorriflesquad
+		Factions: cn, ir, kp, ins
+		ClassName: options-starting-units.unlabeled
+
+editorworld:
+	Inherits: ^baseworld
+	BuildableTerrainOverlay:
+		AllowedTerrainTypes:
+		Palette:
+	EditorActionManager:
+	EditorActorLayer:
+	EditorCursorLayer:
+	MarkerLayerOverlay:
+	TerrainGeometryOverlay:

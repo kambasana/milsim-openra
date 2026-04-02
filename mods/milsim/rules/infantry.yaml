@@ -1,0 +1,490 @@
+# =============================================================================
+# INFANTRY BASE TEMPLATE
+# =============================================================================
+
+^Infantry:
+	AlwaysVisible:
+	BodyOrientation:
+		QuantizedFacings: 8
+	HitShape:
+		Type: Circle
+			Radius: 256
+	Mobile:
+		Speed: 56
+		Locomotor: foot
+	Selectable:
+		Priority: 5
+	Targetable:
+		TargetTypes: Ground, Infantry
+	Health:
+		HP: 10000
+	RevealsShroud:
+		Range: 5c0
+	AutoTarget:
+		InitialStance: ReturnFire
+	AutoTargetPriority@Default:
+		ValidTargets: Ground, Infantry, Vehicle
+	AttackFrontal:
+		FacingTolerance: 512
+	WithInfantryBody:
+	RenderSprites:
+	MapEditorData:
+		Categories: Infantry
+	Voiced:
+		VoiceSet: GenericVoice
+
+# =============================================================================
+# US ARMY
+# =============================================================================
+
+us_riflesquad:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 10
+		Prerequisites: ~us
+		Description: actor-us-riflesquad.description
+	Valued:
+		Cost: 200
+	Tooltip:
+		Name: actor-us-riflesquad.name
+		GenericName: actor-infantry.name
+	Health:
+		HP: 12000
+	Mobile:
+		Speed: 56
+	Armament@PRIMARY:
+		Weapon: M4A1_Carbine
+	Armament@SECONDARY:
+		Weapon: M249_SAW
+	RevealsShroud:
+		Range: 6c0
+	RenderSprites:
+		Image: us_riflesquad
+
+us_weaponssquad:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 20
+		Prerequisites: ~us
+		Description: actor-us-weaponssquad.description
+	Valued:
+		Cost: 300
+	Tooltip:
+		Name: actor-us-weaponssquad.name
+		GenericName: actor-infantry.name
+	Health:
+		HP: 10000
+	Mobile:
+		Speed: 43
+	Armament@PRIMARY:
+		Weapon: M240B_MMG
+	RevealsShroud:
+		Range: 7c0
+	RenderSprites:
+		Image: us_weaponssquad
+
+us_javelinteam:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 30
+		Prerequisites: ~us
+		Description: actor-us-javelinteam.description
+	Valued:
+		Cost: 500
+	Tooltip:
+		Name: actor-us-javelinteam.name
+		GenericName: actor-antitank.name
+	Health:
+		HP: 6000
+	Mobile:
+		Speed: 50
+	Armament@PRIMARY:
+		Weapon: FGM148_Javelin
+	Armament@SECONDARY:
+		Weapon: M4A1_Carbine
+	RevealsShroud:
+		Range: 6c0
+	RenderSprites:
+		Image: us_javelinteam
+
+us_sniper:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 40
+		Prerequisites: ~us
+		Description: actor-us-sniper.description
+	Valued:
+		Cost: 600
+	Tooltip:
+		Name: actor-us-sniper.name
+		GenericName: actor-sniper.name
+	Health:
+		HP: 4000
+	Mobile:
+		Speed: 43
+	Armament@PRIMARY:
+		Weapon: M110_SASS
+	RevealsShroud:
+		Range: 10c0
+	Cloak:
+		InitialDelay: 100
+		CloakDelay: 80
+		CloakTypes: Cloak
+		IsPlayerPalette: true
+	RenderSprites:
+		Image: us_sniper
+
+# =============================================================================
+# RUSSIAN GROUND FORCES
+# =============================================================================
+
+ru_motorriflesquad:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 10
+		Prerequisites: ~ru
+		Description: actor-ru-motorriflesquad.description
+	Valued:
+		Cost: 150
+	Tooltip:
+		Name: actor-ru-motorriflesquad.name
+		GenericName: actor-infantry.name
+	Health:
+		HP: 10000
+	Mobile:
+		Speed: 56
+	Armament@PRIMARY:
+		Weapon: AK74M_Rifle
+	Armament@SECONDARY:
+		Weapon: RPG7V2
+	RevealsShroud:
+		Range: 5c0
+	RenderSprites:
+		Image: ru_motorriflesquad
+
+ru_pkmteam:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 20
+		Prerequisites: ~ru
+		Description: actor-ru-pkmteam.description
+	Valued:
+		Cost: 250
+	Tooltip:
+		Name: actor-ru-pkmteam.name
+		GenericName: actor-infantry.name
+	Health:
+		HP: 8000
+	Mobile:
+		Speed: 43
+	Armament@PRIMARY:
+		Weapon: PKM_MMG
+	RevealsShroud:
+		Range: 7c0
+	RenderSprites:
+		Image: ru_pkmteam
+
+ru_kornetteam:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 30
+		Prerequisites: ~ru
+		Description: actor-ru-kornetteam.description
+	Valued:
+		Cost: 450
+	Tooltip:
+		Name: actor-ru-kornetteam.name
+		GenericName: actor-antitank.name
+	Health:
+		HP: 6000
+	Mobile:
+		Speed: 43
+	Armament@PRIMARY:
+		Weapon: Kornet_ATGM
+	Armament@SECONDARY:
+		Weapon: AK74M_Rifle
+	RevealsShroud:
+		Range: 8c0
+	RenderSprites:
+		Image: ru_kornetteam
+
+ru_spetsnaz:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 40
+		Prerequisites: ~ru
+		Description: actor-ru-spetsnaz.description
+	Valued:
+		Cost: 700
+	Tooltip:
+		Name: actor-ru-spetsnaz.name
+		GenericName: actor-specialforces.name
+	Health:
+		HP: 15000
+	Mobile:
+		Speed: 62
+	Armament@PRIMARY:
+		Weapon: AK12_Rifle
+	Armament@SECONDARY:
+		Weapon: VSS_Vintorez
+	RevealsShroud:
+		Range: 8c0
+	Cloak:
+		InitialDelay: 80
+		CloakDelay: 60
+		CloakTypes: Cloak
+		IsPlayerPalette: true
+	RenderSprites:
+		Image: ru_spetsnaz
+
+# =============================================================================
+# CHINESE PLA
+# =============================================================================
+
+cn_riflesquad:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 10
+		Prerequisites: ~cn
+		Description: actor-cn-riflesquad.description
+	Valued:
+		Cost: 175
+	Tooltip:
+		Name: actor-cn-riflesquad.name
+		GenericName: actor-infantry.name
+	Health:
+		HP: 11000
+	Mobile:
+		Speed: 56
+	Armament@PRIMARY:
+		Weapon: QBZ191_Rifle
+	RevealsShroud:
+		Range: 5c0
+	RenderSprites:
+		Image: cn_riflesquad
+
+cn_hj12team:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 30
+		Prerequisites: ~cn
+		Description: actor-cn-hj12team.description
+	Valued:
+		Cost: 500
+	Tooltip:
+		Name: actor-cn-hj12team.name
+		GenericName: actor-antitank.name
+	Health:
+		HP: 6000
+	Mobile:
+		Speed: 50
+	Armament@PRIMARY:
+		Weapon: HJ12_ATGM
+	Armament@SECONDARY:
+		Weapon: QBZ191_Rifle
+	RevealsShroud:
+		Range: 6c0
+	RenderSprites:
+		Image: cn_hj12team
+
+# =============================================================================
+# UK FORCES
+# =============================================================================
+
+uk_riflesection:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 10
+		Prerequisites: ~uk
+		Description: actor-uk-riflesection.description
+	Valued:
+		Cost: 225
+	Tooltip:
+		Name: actor-uk-riflesection.name
+		GenericName: actor-infantry.name
+	Health:
+		HP: 11000
+	Mobile:
+		Speed: 56
+	Armament@PRIMARY:
+		Weapon: L85A3_Rifle
+	Armament@SECONDARY:
+		Weapon: L7A2_LMG
+	RevealsShroud:
+		Range: 6c0
+	RenderSprites:
+		Image: uk_riflesection
+
+uk_nlaw_team:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 30
+		Prerequisites: ~uk
+		Description: actor-uk-nlawteam.description
+	Valued:
+		Cost: 400
+	Tooltip:
+		Name: actor-uk-nlawteam.name
+		GenericName: actor-antitank.name
+	Health:
+		HP: 6000
+	Mobile:
+		Speed: 50
+	Armament@PRIMARY:
+		Weapon: NLAW_ATGM
+	Armament@SECONDARY:
+		Weapon: L85A3_Rifle
+	RevealsShroud:
+		Range: 6c0
+	RenderSprites:
+		Image: uk_nlaw_team
+
+# =============================================================================
+# ISRAELI DEFENSE FORCES
+# =============================================================================
+
+il_riflesquad:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 10
+		Prerequisites: ~il
+		Description: actor-il-riflesquad.description
+	Valued:
+		Cost: 250
+	Tooltip:
+		Name: actor-il-riflesquad.name
+		GenericName: actor-infantry.name
+	Health:
+		HP: 13000
+	Mobile:
+		Speed: 56
+	Armament@PRIMARY:
+		Weapon: Tavor_Rifle
+	RevealsShroud:
+		Range: 6c0
+	RenderSprites:
+		Image: il_riflesquad
+
+il_spiketeam:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 30
+		Prerequisites: ~il
+		Description: actor-il-spiketeam.description
+	Valued:
+		Cost: 550
+	Tooltip:
+		Name: actor-il-spiketeam.name
+		GenericName: actor-antitank.name
+	Health:
+		HP: 6000
+	Mobile:
+		Speed: 50
+	Armament@PRIMARY:
+		Weapon: Spike_ATGM
+	Armament@SECONDARY:
+		Weapon: Tavor_Rifle
+	RevealsShroud:
+		Range: 7c0
+	RenderSprites:
+		Image: il_spiketeam
+
+# =============================================================================
+# IRANIAN FORCES (IRGC)
+# =============================================================================
+
+ir_irgc_squad:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 10
+		Prerequisites: ~ir
+		Description: actor-ir-irgcsquad.description
+	Valued:
+		Cost: 125
+	Tooltip:
+		Name: actor-ir-irgcsquad.name
+		GenericName: actor-infantry.name
+	Health:
+		HP: 9000
+	Mobile:
+		Speed: 56
+	Armament@PRIMARY:
+		Weapon: AK47_Rifle
+	Armament@SECONDARY:
+		Weapon: RPG7V2
+	RevealsShroud:
+		Range: 5c0
+	RenderSprites:
+		Image: ir_irgc_squad
+
+# =============================================================================
+# INSURGENT / NON-STATE ACTORS
+# =============================================================================
+
+ins_cell:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 10
+		Prerequisites: ~ins
+		Description: actor-ins-cell.description
+	Valued:
+		Cost: 75
+	Tooltip:
+		Name: actor-ins-cell.name
+		GenericName: actor-fighter.name
+	Health:
+		HP: 6000
+	Mobile:
+		Speed: 56
+	Armament@PRIMARY:
+		Weapon: AK47_Rifle
+	RevealsShroud:
+		Range: 4c0
+	Cloak:
+		InitialDelay: 50
+		CloakDelay: 120
+		CloakTypes: Cloak
+		IsPlayerPalette: true
+	RenderSprites:
+		Image: ins_cell
+
+ins_rpg:
+	Inherits: ^Infantry
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 20
+		Prerequisites: ~ins
+		Description: actor-ins-rpg.description
+	Valued:
+		Cost: 125
+	Tooltip:
+		Name: actor-ins-rpg.name
+		GenericName: actor-fighter.name
+	Health:
+		HP: 5000
+	Mobile:
+		Speed: 50
+	Armament@PRIMARY:
+		Weapon: RPG7V2
+	Armament@SECONDARY:
+		Weapon: AK47_Rifle
+	RevealsShroud:
+		Range: 4c0
+	RenderSprites:
+		Image: ins_rpg
