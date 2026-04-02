@@ -1,75 +1,167 @@
-# Infantry sprite sequences
-# Each unit needs idle + walk animations in 8 directions
-# Using placeholder PNG sprites until art pipeline is ready
+# Infantry sprite sequences — OpenRA format
+# Each infantry unit has 342 frames: 8-facing animations + death sequences
+# Frame layout matches RA e1.shp format exactly
+# Using placeholder single-frame PNGs until AI-generated sprite sheets are ready
 
+# Shared defaults template
+^InfantrySequence:
+	stand:
+		Facings: 8
+	stand2:
+		Start: 8
+		Facings: 8
+	run:
+		Start: 16
+		Length: 6
+		Facings: 8
+		Tick: 100
+	shoot:
+		Start: 64
+		Length: 8
+		Facings: 8
+	liedown:
+		Start: 128
+		Length: 2
+		Facings: 8
+	prone-stand:
+		Start: 144
+		Stride: 4
+		Facings: 8
+	prone-run:
+		Start: 144
+		Length: 4
+		Facings: 8
+		Tick: 100
+	standup:
+		Start: 176
+		Length: 2
+		Facings: 8
+	prone-shoot:
+		Start: 192
+		Length: 8
+		Facings: 8
+	idle1:
+		Start: 256
+		Length: 16
+		Tick: 120
+	idle2:
+		Start: 272
+		Length: 16
+		Tick: 120
+	die1:
+		Start: 288
+		Length: 8
+		Tick: 80
+	die2:
+		Start: 296
+		Length: 8
+		Tick: 80
+	die3:
+		Start: 304
+		Length: 8
+		Tick: 80
+	die4:
+		Start: 312
+		Length: 12
+		Tick: 80
+	die5:
+		Start: 324
+		Length: 18
+		Tick: 80
+
+# US Infantry
 us_riflesquad:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/us_riflesquad.png
 
 us_weaponssquad:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/us_weaponssquad.png
 
 us_javelinteam:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/us_javelinteam.png
 
 us_sniper:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/us_sniper.png
 
+# Russian Infantry
 ru_motorriflesquad:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/ru_motorriflesquad.png
 
 ru_pkmteam:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/ru_pkmteam.png
 
 ru_kornetteam:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/ru_kornetteam.png
 
 ru_spetsnaz:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/ru_spetsnaz.png
 
+# Chinese Infantry
 cn_riflesquad:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/cn_riflesquad.png
 
 cn_hj12team:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/cn_hj12team.png
 
+# UK Infantry
 uk_riflesection:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/uk_riflesection.png
 
 uk_nlaw_team:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/uk_nlaw_team.png
 
+# Israeli Infantry
 il_riflesquad:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/il_riflesquad.png
 
 il_spiketeam:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/il_spiketeam.png
 
+# Iranian Infantry
 ir_irgc_squad:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/ir_irgc_squad.png
 
+# Insurgent Infantry
 ins_cell:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/ins_cell.png
 
 ins_rpg:
-	idle:
+	Inherits: ^InfantrySequence
+	Defaults:
 		Filename: sequences/assets/ins_rpg.png
 
+# System
 mpspawn:
 	idle:
 		Filename: sequences/assets/mpspawn.png

@@ -1,108 +1,168 @@
-# Vehicle sprite sequences
-# Each vehicle needs hull + turret sprites in multiple facings
+# Vehicle sprite sequences — OpenRA format
+# Hulls: 32 facings, 96x96 per frame
+# Turrets: 32 facings, separate sprite sheet, overlaid by engine
 
+# US Vehicles
 us_m1a2:
-	idle:
+	Defaults:
 		Filename: sequences/assets/us_m1a2.png
+	idle:
+		Facings: 32
 	turret:
 		Filename: sequences/assets/us_m1a2_turret.png
+		Facings: 32
 
 us_m2bradley:
-	idle:
+	Defaults:
 		Filename: sequences/assets/us_m2bradley.png
+	idle:
+		Facings: 32
 	turret:
 		Filename: sequences/assets/us_m2bradley_turret.png
+		Facings: 32
 
 us_stryker:
-	idle:
+	Defaults:
 		Filename: sequences/assets/us_stryker.png
+	idle:
+		Facings: 32
 
 us_m109:
-	idle:
+	Defaults:
 		Filename: sequences/assets/us_m109.png
+	idle:
+		Facings: 32
 	turret:
 		Filename: sequences/assets/us_m109_turret.png
+		Facings: 32
 
 us_himars:
-	idle:
+	Defaults:
 		Filename: sequences/assets/us_himars.png
+	idle:
+		Facings: 32
 
 us_jltv:
-	idle:
+	Defaults:
 		Filename: sequences/assets/us_jltv.png
-
-ru_t90m:
 	idle:
+		Facings: 32
+
+# Russian Vehicles
+ru_t90m:
+	Defaults:
 		Filename: sequences/assets/ru_t90m.png
+	idle:
+		Facings: 32
 	turret:
 		Filename: sequences/assets/ru_t90m_turret.png
+		Facings: 32
 
 ru_t72b3m:
-	idle:
+	Defaults:
 		Filename: sequences/assets/ru_t72b3m.png
+	idle:
+		Facings: 32
 	turret:
 		Filename: sequences/assets/ru_t72b3m_turret.png
+		Facings: 32
 
 ru_bmp3:
-	idle:
+	Defaults:
 		Filename: sequences/assets/ru_bmp3.png
+	idle:
+		Facings: 32
 	turret:
 		Filename: sequences/assets/ru_bmp3_turret.png
+		Facings: 32
 
 ru_btr82a:
-	idle:
+	Defaults:
 		Filename: sequences/assets/ru_btr82a.png
+	idle:
+		Facings: 32
 	turret:
 		Filename: sequences/assets/ru_btr82a_turret.png
+		Facings: 32
 
 ru_2s19:
-	idle:
+	Defaults:
 		Filename: sequences/assets/ru_2s19.png
+	idle:
+		Facings: 32
 	turret:
 		Filename: sequences/assets/ru_2s19_turret.png
+		Facings: 32
 
 ru_bm21:
-	idle:
+	Defaults:
 		Filename: sequences/assets/ru_bm21.png
-
-cn_ztz99a:
 	idle:
+		Facings: 32
+
+# Chinese Vehicles
+cn_ztz99a:
+	Defaults:
 		Filename: sequences/assets/cn_ztz99a.png
+	idle:
+		Facings: 32
 	turret:
 		Filename: sequences/assets/cn_ztz99a_turret.png
+		Facings: 32
 
 cn_zbd04a:
-	idle:
+	Defaults:
 		Filename: sequences/assets/cn_zbd04a.png
+	idle:
+		Facings: 32
 	turret:
 		Filename: sequences/assets/cn_zbd04a_turret.png
+		Facings: 32
 
+# UK Vehicles
 uk_challenger2:
-	idle:
+	Defaults:
 		Filename: sequences/assets/uk_challenger2.png
+	idle:
+		Facings: 32
 	turret:
 		Filename: sequences/assets/uk_challenger2_turret.png
+		Facings: 32
 
 uk_warrior:
-	idle:
+	Defaults:
 		Filename: sequences/assets/uk_warrior.png
+	idle:
+		Facings: 32
 	turret:
 		Filename: sequences/assets/uk_warrior_turret.png
+		Facings: 32
 
+# Israeli Vehicles
 il_merkava4:
-	idle:
+	Defaults:
 		Filename: sequences/assets/il_merkava4.png
+	idle:
+		Facings: 32
 	turret:
 		Filename: sequences/assets/il_merkava4_turret.png
+		Facings: 32
 
 il_namer:
-	idle:
+	Defaults:
 		Filename: sequences/assets/il_namer.png
-
-ins_technical:
 	idle:
+		Facings: 32
+
+# Insurgent Vehicles
+ins_technical:
+	Defaults:
 		Filename: sequences/assets/ins_technical.png
+	idle:
+		Facings: 32
 
 ins_vbied:
-	idle:
+	Defaults:
 		Filename: sequences/assets/ins_vbied.png
+	idle:
+		Facings: 32
